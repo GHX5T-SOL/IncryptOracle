@@ -2655,53 +2655,7 @@ async function createPredictionMarket() {
                         ))}
                           </div>
                         </div>
-
-                    <div className="bg-dark-900 rounded-lg p-4">
-                      <h4 className="text-lg font-semibold text-white mb-3">Deploy from source:</h4>
-                      <pre className="text-sm text-gray-300 overflow-x-auto">
-                        <code>{`# Clone and install
-git clone https://github.com/GHX5T-SOL/IncryptOracle.git
-cd IncryptOracle
-npm install
-
-# Configure .env with your private key
-# Then deploy
-npm run deploy:testnet`}</code>
-                      </pre>
-                    </div>
                       </div>
-                      
-                  {/* BSC Mainnet */}
-                  <div>
-                    <h3 className="text-2xl font-bold text-white mb-4">BSC Mainnet</h3>
-                    <div className="bg-dark-900 rounded-lg p-4">
-                      <pre className="text-sm text-gray-300 overflow-x-auto">
-                        <code>{`# Deploy to mainnet (requires mainnet setup)
-npm run deploy:mainnet
-
-# Remember to:
-# 1. Update environment variables
-# 2. Verify contracts on BSCScan  
-# 3. Initialize with proper parameters
-# 4. Transfer ownership to DAO timelock`}</code>
-                      </pre>
-                      </div>
-                    </div>
-
-                  {/* Vercel Deployment */}
-                  <div>
-                    <h3 className="text-2xl font-bold text-white mb-4">Vercel Deployment</h3>
-                    <div className="bg-dark-900 rounded-lg p-4">
-                      <pre className="text-sm text-gray-300 overflow-x-auto">
-                        <code>{`{
-  "framework": "nextjs",
-  "buildCommand": "npm run build",
-  "outputDirectory": ".next",
-  "installCommand": "npm install"
-}`}</code>
-                      </pre>
-                    </div>
-                  </div>
                     </div>
                   </div>
                 </section>
